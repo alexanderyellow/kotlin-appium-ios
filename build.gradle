@@ -1,0 +1,59 @@
+plugins {
+    alias(libs.plugins.kotlin.jvm)
+    alias(libs.plugins.allure)
+}
+
+group = 'com.planner5d'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation libs.kotlin.stdlib
+    testImplementation libs.appium.java.client
+    testImplementation libs.assertj.core
+    testImplementation libs.junit.jupiter.api
+    testImplementation platform(libs.allure.bom)
+    testImplementation libs.bundles.allure
+    testImplementation libs.log4j.core
+    testImplementation libs.log4j.slf4j2.impl
+    testImplementation platform(libs.jackson.bom)
+    testImplementation libs.bundles.jackson
+    testImplementation libs.smallrye.config
+    testImplementation libs.smallrye.config.yaml
+
+    testRuntimeOnly libs.junit.jupiter.engine
+}
+
+tasks.named('test', Test) {
+    systemProperty 'log.level', System.getProperty('log.level', 'info')
+
+    useJUnitPlatform()
+
+    testLogging {
+        events "started", "passed", "skipped", "failed"
+        exceptionFormat = 'full'
+        showCauses = true
+        showExceptions = true
+        showStackTraces = true
+        showStandardStreams = true
+    }
+
+    afterSuite { desc, result ->
+        if (!desc.parent) {
+            println "-------"
+            println "Results: ${result.resultType} (${result.testCount} tests, ${result.successfulTestCount} successes, ${result.failedTestCount} failures, ${result.skippedTestCount} skipped)"
+            println "-------"
+        }
+    }
+}
+
+allure {
+    version = libs.versions.allure.get()
+}
+
+kotlin {
+    jvmToolchain(21)
+}

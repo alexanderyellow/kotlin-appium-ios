@@ -1,0 +1,5 @@
+appium-server-url: http://127.0.0.1:4723
+app-path: src/test/resources/you-are-awesome.app
+device-name: iPhone 17 Pro
+platform-version: 26.1
+screenshots-dir: screenshots

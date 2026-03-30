@@ -1,0 +1,35 @@
+[versions]
+kotlin = "2.1.20"
+allure = "2.33.0"
+allurePlugin = "3.0.2"
+appium = "10.1.0"
+assertj = "3.27.7"
+junit = "6.0.3"
+smallryeConfig = "3.12.4"
+log4j = "2.25.3"
+jackson = "2.21.2"
+
+[libraries]
+kotlin-stdlib = { module = "org.jetbrains.kotlin:kotlin-stdlib", version.ref = "kotlin" }
+appium-java-client = { module = "io.appium:java-client", version.ref = "appium" }
+assertj-core = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit" }
+junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit" }
+log4j-core = { module = "org.apache.logging.log4j:log4j-core", version.ref = "log4j" }
+log4j-slf4j2-impl = { module = "org.apache.logging.log4j:log4j-slf4j2-impl", version.ref = "log4j" }
+jackson-bom = { module = "com.fasterxml.jackson:jackson-bom", version.ref = "jackson" }
+jackson-dataformat-yaml = { module = "com.fasterxml.jackson.dataformat:jackson-dataformat-yaml" }
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind" }
+allure-bom = { module = "io.qameta.allure:allure-bom", version.ref = "allure" }
+allure-junit-platform = { module = "io.qameta.allure:allure-junit-platform" }
+smallrye-config = { group = "io.smallrye.config", name = "smallrye-config", version.ref = "smallryeConfig" }
+smallrye-config-yaml = { group = "io.smallrye.config", name = "smallrye-config-source-yaml", version.ref = "smallryeConfig" }
+
+[bundles]
+allure = ["allure-junit-platform"]
+jackson = ["jackson-dataformat-yaml", "jackson-databind"]
+
+
+[plugins]
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+allure = { id = "io.qameta.allure", version.ref = "allurePlugin" }
