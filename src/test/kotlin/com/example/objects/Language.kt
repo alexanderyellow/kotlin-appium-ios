@@ -1,4 +1,4 @@
-package com.planner5d.objects
+package com.example.objects
 
 enum class Language(val languageName: String) {
     ENGLISH("You are awesome!"),

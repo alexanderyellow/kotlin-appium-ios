@@ -13,7 +13,7 @@ Configuration:
       AppenderRef:
         ref: Console
     Logger:
-      - name: com.planner5d
+      - name: com.example
         level: "${sys:log.level:-info}"
         additivity: false
         AppenderRef:

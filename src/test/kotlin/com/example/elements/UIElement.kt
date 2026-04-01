@@ -1,6 +1,6 @@
-package com.planner5d.elements
+package com.example.elements
 
-import com.planner5d.utils.getLogger
+import com.example.utils.getLogger
 import io.appium.java_client.AppiumDriver
 import org.openqa.selenium.By
 import kotlin.reflect.KProperty

@@ -1,8 +1,8 @@
-package com.planner5d.tests.extensions
+package com.example.tests.extensions
 
-import com.planner5d.config.ConfigManager
-import com.planner5d.utils.attachToAllure
-import com.planner5d.utils.saveScreenshot
+import com.example.config.ConfigManager
+import com.example.utils.attachToAllure
+import com.example.utils.saveScreenshot
 import io.appium.java_client.ios.IOSDriver
 import org.junit.jupiter.api.extension.AfterTestExecutionCallback
 import org.junit.jupiter.api.extension.ExtensionContext

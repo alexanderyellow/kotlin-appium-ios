@@ -1,4 +1,4 @@
-# Planner5D iOS Test Automation
+# iOS Test Automation
 
 iOS mobile test automation framework.
 

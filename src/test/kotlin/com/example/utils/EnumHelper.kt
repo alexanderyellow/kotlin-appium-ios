@@ -1,4 +1,4 @@
-package com.planner5d.utils
+package com.example.utils
 
 inline fun <reified T : Enum<T>> valueOfOrNull(name: String): T? {
     return try {

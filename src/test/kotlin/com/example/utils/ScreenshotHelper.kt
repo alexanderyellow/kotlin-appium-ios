@@ -1,4 +1,4 @@
-package com.planner5d.utils
+package com.example.utils
 
 import io.appium.java_client.ios.IOSDriver
 import io.qameta.allure.Allure

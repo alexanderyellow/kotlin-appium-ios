@@ -1,7 +1,7 @@
-package com.planner5d.screens
+package com.example.screens
 
-import com.planner5d.elements.AppiumElement
-import com.planner5d.utils.getLogger
+import com.example.elements.AppiumElement
+import com.example.utils.getLogger
 import io.appium.java_client.AppiumDriver
 import org.openqa.selenium.TimeoutException
 

@@ -1,9 +1,9 @@
-package com.planner5d.tests
+package com.example.tests
 
-import com.planner5d.objects.Language
-import com.planner5d.screens.MainScreen
-import com.planner5d.screens.SplashScreen
-import com.planner5d.utils.valueOfOrNull
+import com.example.objects.Language
+import com.example.screens.MainScreen
+import com.example.screens.SplashScreen
+import com.example.utils.valueOfOrNull
 import io.qameta.allure.Feature
 import io.qameta.allure.Story
 import org.junit.jupiter.api.BeforeEach

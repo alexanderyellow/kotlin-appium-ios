@@ -1,7 +1,7 @@
-package com.planner5d.screens
+package com.example.screens
 
-import com.planner5d.elements.button
-import com.planner5d.elements.text
+import com.example.elements.button
+import com.example.elements.text
 import io.appium.java_client.AppiumBy
 import io.appium.java_client.ios.IOSDriver
 import io.qameta.allure.Step

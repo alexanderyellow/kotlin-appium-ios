@@ -1,4 +1,4 @@
-package com.planner5d.elements
+package com.example.elements
 
 import io.appium.java_client.AppiumDriver
 import org.openqa.selenium.By

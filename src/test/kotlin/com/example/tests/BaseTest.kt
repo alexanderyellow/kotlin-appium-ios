@@ -1,11 +1,9 @@
-package com.planner5d.tests
+package com.example.tests
 
-import com.planner5d.driver.AppiumDriverManager
-import com.planner5d.tests.extensions.ScreenshotExtension
+import com.example.driver.AppiumDriverManager
+import com.example.tests.extensions.ScreenshotExtension
 import io.appium.java_client.ios.IOSDriver
-import org.junit.jupiter.api.AfterAll
 import org.junit.jupiter.api.AfterEach
-import org.junit.jupiter.api.BeforeAll
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Timeout
 import org.junit.jupiter.api.extension.RegisterExtension

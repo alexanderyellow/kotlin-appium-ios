@@ -3,7 +3,7 @@ plugins {
     alias(libs.plugins.allure)
 }
 
-group = 'com.planner5d'
+group = 'com.example'
 version = '1.0.0'
 
 repositories {

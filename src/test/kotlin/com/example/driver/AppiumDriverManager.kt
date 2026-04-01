@@ -1,7 +1,7 @@
-package com.planner5d.driver
+package com.example.driver
 
-import com.planner5d.config.AppConfig
-import com.planner5d.config.ConfigManager
+import com.example.config.AppConfig
+import com.example.config.ConfigManager
 import io.appium.java_client.ios.IOSDriver
 import io.appium.java_client.ios.options.XCUITestOptions
 import java.io.File

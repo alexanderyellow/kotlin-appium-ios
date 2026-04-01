@@ -1,4 +1,4 @@
-package com.planner5d.config
+package com.example.config
 
 import io.smallrye.config.SmallRyeConfigBuilder
 
